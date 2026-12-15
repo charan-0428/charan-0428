@@ -4,9 +4,9 @@ Java full-stack developer with 2 years of experience building production systems
 
 Currently a Software Engineer at **MADify Labs**. Based in Karimnagar, Telangana, India.
 
-#### What I've been building
-- **LearnStack** ([practicai.tech](https://practicai.tech)): Spring Boot API and Next.js learning platform in production, with a community forum and group chat, live-course teaching tools, per-audience feature flags, multipart uploads to Cloudflare R2 and SES email delivery.
-- **Vidya**: school management platform with a Spring Boot API, Angular web console and student and parent portals.
+#### Personal projects
+- **Learning platform:** Spring Boot API and Next.js web app with a community forum and group chat, live-course teaching tools, per-audience feature flags, multipart uploads to object storage and transactional email delivery.
+- **School management platform:** Spring Boot API and Angular web console with student and parent portals, a homework module and PDF fee receipts.
 
 #### Tech stack
 - **Backend:** Java, Spring Boot, Spring Security (OAuth2, JWT), Spring Data JPA, Hibernate, Flyway
